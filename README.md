@@ -1,6 +1,11 @@
-# JSON Schema Form Studio
+﻿# JSON Schema Form Studio
 
 An interactive **TypeScript + React 18 + Tailwind CSS** web application that parses JSON Schema definitions in real time, generates typed form controls, validates constraints (`required`, `minimum`, `maximum`, `enum`), and outputs live JSON payloads.
+
+
+## Screenshot
+
+![JSON Schema Form Studio Screenshot](./docs/screenshot.png)
 
 ## Tech Stack
 
